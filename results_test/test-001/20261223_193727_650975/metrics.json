@@ -1,0 +1,13 @@
+{
+    "task_id": "test-001",
+    "rounds": 1,
+    "llm_calls": 1,
+    "prompt_tokens": 100,
+    "completion_tokens": 50,
+    "llm_duration": 0.0,
+    "tool_calls": 1,
+    "tool_duration": 0.5,
+    "total_duration": 0.00011292693670839071,
+    "errors": 0,
+    "success": null
+}

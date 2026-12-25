@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-23T19:37:27.651030+08:00", "task_id": "test-001", "event": "task_start", "metadata": {}}
+{"timestamp": "2026-12-23T19:37:27.651084+08:00", "task_id": "test-001", "event": "agent_step", "round_id": 1, "input_data": "测试输入", "output_data": "测试输出", "action": "print('hello')", "observation": "hello"}
+{"timestamp": "2026-12-23T19:37:27.651109+08:00", "task_id": "test-001", "event": "llm_stats", "api_calls": 1, "prompt_tokens": 100, "completion_tokens": 50, "model": "test-model"}
+{"timestamp": "2026-12-23T19:37:27.651127+08:00", "task_id": "test-001", "event": "tool_call", "command": "print('hello')", "duration": 0.5, "output": "hello", "exit_code": null}
+{"timestamp": "2026-12-23T19:37:27.651144+08:00", "task_id": "test-001", "event": "task_end", "total_duration": 0.00011292693670839071, "success": null}

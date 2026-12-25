@@ -1,0 +1,13 @@
+{
+    "task_id": "hook-test-001",
+    "rounds": 1,
+    "llm_calls": 1,
+    "prompt_tokens": 200,
+    "completion_tokens": 100,
+    "llm_duration": 0.0,
+    "tool_calls": 1,
+    "tool_duration": 0.8,
+    "total_duration": 0.00010679394472390413,
+    "errors": 0,
+    "success": null
+}

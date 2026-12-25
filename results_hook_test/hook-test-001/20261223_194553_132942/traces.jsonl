@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-23T19:45:53.133040+08:00", "task_id": "hook-test-001", "event": "task_start", "metadata": {}}
+{"timestamp": "2026-12-23T19:45:53.133089+08:00", "task_id": "hook-test-001", "event": "tool_call", "command": "print('hello')", "duration": 0.8, "output": "hello", "exit_code": null}
+{"timestamp": "2026-12-23T19:45:53.133115+08:00", "task_id": "hook-test-001", "event": "llm_stats", "api_calls": 1, "prompt_tokens": 200, "completion_tokens": 100, "model": "test-model"}
+{"timestamp": "2026-12-23T19:45:53.133131+08:00", "task_id": "hook-test-001", "event": "agent_step", "round_id": 1, "input_data": "请帮我修复一个 Python 函数", "output_data": "我分析了代码并找到了问题", "action": "print('hello')", "observation": "hello"}
+{"timestamp": "2026-12-23T19:45:53.133148+08:00", "task_id": "hook-test-001", "event": "task_end", "total_duration": 0.00010679394472390413, "success": null}

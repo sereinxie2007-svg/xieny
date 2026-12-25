@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-23T19:34:27.586128+08:00", "task_id": "test-001", "event": "task_start", "metadata": {}}
+{"timestamp": "2026-12-23T19:34:27.586178+08:00", "task_id": "test-001", "event": "agent_step", "round_id": 1, "input_data": "测试输入", "output_data": "测试输出", "action": "print('hello')", "observation": "hello"}
